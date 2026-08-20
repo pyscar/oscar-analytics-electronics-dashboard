@@ -1,4 +1,3 @@
-``
 # Oscar Analytics — Electronics Sales Analytics Dashboard
 
 ## Project Overview
